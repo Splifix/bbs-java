@@ -1,0 +1,12 @@
+spring:
+  profiles:
+    active: loc
+app:
+  id: bbs-java
+
+#试用application-loc配置文件
+---
+spring:
+  config:
+    activate:
+      on-profile: loc
